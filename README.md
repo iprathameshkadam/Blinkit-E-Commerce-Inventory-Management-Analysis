@@ -112,3 +112,12 @@ Calculated price per gram to identify value-for-money products
 Grouped products based on weight into Low, Medium, and Bulk categories
 
 Measured total inventory weight per product category
+
+## 👨‍💻 About the Author
+
+Hey, I’m **Prathamesh Kadam** — an aspiring Data Analyst & AI/Data Science Engineer.
+
+- 💼 **LinkedIn:** [Prathamesh Kadam](https://www.linkedin.com/in/iamprathamz/)
+- 💻 **GitHub:** [@iprathameshkadam](https://github.com/iprathameshkadam)
+
+---
